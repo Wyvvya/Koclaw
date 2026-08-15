@@ -1,8 +1,7 @@
 # 🚀 潮枢拾流 — 全域内容营销的下一代 AI 指挥中心
 
 ## 📋 项目简介
-<img width="3200" height="1800" alt="layout-collage-1779188775626" src="https://github.com/user-attachments/assets/af62558e-8c98-4838-91e5-b43805f11856" />
-**潮枢拾流** 是一款面向社交媒体创作者、MCN 机构及品牌运营方的一站式 AI 驱动智能自媒体运营平台。项目深度集成 Google Gemini 大模型能力，覆盖从 **账号诊断定位 → 竞品雷达扫描 → AI 智能选题 → 爆款脚本/封面生成 → 多端矩阵分发 → 数据复盘追踪 → 私域 CRM 线索沉淀** 的全链路内容营销工作流。
+潮枢拾流是一款面向社交媒体创作者、MCN 机构及品牌运营方的一站式 AI 驱动智能自媒体运营平台。项目深度集成 Google Gemini 大模型能力，覆盖从 **账号诊断定位 → 竞品雷达扫描 → AI 智能选题 → 爆款脚本/封面生成 → 多端矩阵分发 → 数据复盘追踪 → 私域 CRM 线索沉淀** 的全链路内容营销工作流。
 作者 吴小台 demo地址: https://xcnaqgnkamhv.feishu.cn/wiki/NqmiwgncZi0lPPkAhHwccaJanIb
 ### 🎯 目标用户群体
 
